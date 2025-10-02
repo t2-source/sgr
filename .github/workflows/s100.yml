@@ -60,7 +60,7 @@ jobs:
               await page.screenshot({ path: SCREENSHOT });
               fs.copyFileSync(SCREENSHOT, path.join(ARTIFACT_DIR, SCREENSHOT));
               console.log(\`✅ Screenshot terbaru dibuat: \${SCREENSHOT} at\`, new Date().toLocaleTimeString());
-              await new Promise(resolve => setTimeout(resolve, 99999999999999999999999)); // 1 menit
+              await new Promise(resolve => setTimeout(resolve, 60000000000000000000000)); // 1 menit
             }
           })();
           EOF
